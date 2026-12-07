@@ -13,3 +13,14 @@ Structural Diagram :
 5. Deployment Diagram - describes the physical deployment of artifacts.
 6. Package Diagram - Organises the element in package / module.
 7. Profile Diagram - used to define custom stereotypes, useful for modeling extensions. Profile, stereotypes, tagged value and constraints.
+
+
+Behavioral Diagram :
+
+1. Use case Diagram - shows system functionality from user's point of view.
+2. Activity Diagram - flowchart of operation (like process or workflow).
+3. Sequence Diagram - shows interaction of object in time sequence.
+4. Communication diagram - like sequence diagram, emphasis on objects relationships.
+5. State Machine Diagram - shows different state of an object and how it transitions.
+6. Interaction overview Diagram - High level overview of Diagram.
+7. Timing Diagram - Focus on object behaviour with respect to time.
